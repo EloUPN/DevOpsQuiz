@@ -32,7 +32,7 @@ Test du déclenchement automatique du pipeline après un git push.
 
 ## Vidéo de démonstration
 
-[Voir la démonstration du projet DevOpsQuiz](LIEN_YOUTUBE)
+[Voir la démonstration du projet DevOpsQuiz](https://youtu.be/JJGzirBupZw)
 
 Cette vidéo présente le fonctionnement du quiz Java
 et l'ensemble de la chaîne CI/CD.
