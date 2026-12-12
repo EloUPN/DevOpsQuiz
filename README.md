@@ -29,3 +29,10 @@ Démarrer une partie avec `docker run --rm -it -v devopsquiz-scores:/data devops
 
 ## Vérification CI Jenkins
 Test du déclenchement automatique du pipeline après un git push.
+
+## Vidéo de démonstration
+
+[Voir la démonstration du projet DevOpsQuiz](LIEN_YOUTUBE)
+
+Cette vidéo présente le fonctionnement du quiz Java
+et l'ensemble de la chaîne CI/CD.
